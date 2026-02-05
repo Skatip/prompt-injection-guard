@@ -1,2 +1,9 @@
-# prompt-injection-guard
-A security-focused framework for detecting and mitigating prompt injection attacks in LLM-based applications.
+
+# Prompt Injection Guard
+
+Detects and blocks malicious prompt injection attempts in LLM systems.
+
+## Features
+- Injection pattern detection
+- Safe system prompts
+- Audit logging
